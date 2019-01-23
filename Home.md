@@ -29,8 +29,8 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 
 # Assembly Procedures
 
+![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/IMG_0729.HEIC)
 
-![](https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-18%20at%209.36.12%20AM.png)
 <img src="https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-20%20at%2012.54.43%20PM.png" width="500" >
 
 # Test Equipment
