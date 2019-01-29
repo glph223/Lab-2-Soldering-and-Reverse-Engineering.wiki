@@ -38,8 +38,6 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 1. Place one of the two *Line Follower Boards* onto each end of the *Line Follower Mount* so that the pegs of the mount poke through the holes in the boards. The sensors should be facing down.
 2. Place the *Line Follower Mount Plate* on top of the mount so that the clip slides through the center slot of the plate.
 3. Snap the line follower assembly to the bottom side of the chassis at the front and route the wires through the large hole of the bottom plate.
-![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
-*I don't remember if these were the colors. It's an easy fix though just tell me the right colors and I'll do it*
 ### Chassis
 1. Snap the *Nub Caster* into the middle slot at the back of the *Bottom Chassis Plate*. The caster should be on the bottom of the plate.
 2. On all four of the corners of the bottom plate, snap the *Side Struts* into place so that they are on the top side.
@@ -60,10 +58,15 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 2. Place the *Battery Holder* into the back cavity between the top and bottom chassis plates. The barrel jack cable should come out on the left side.
 3. Position the *Battery Pack Clip* on top of the battery pack and snap it into the *Bottom Chassis Plate*
 ### Breadboard and Arduino
-
+1. Attach the *Bread Board Power Supply Stick* onto the *Half-Breadboard*.
+2. Attach the *H-Bridge* onto the *Mini Breadboard*.
+3. Place the bread boards on top of the robot, sticky side of the breadboards down.
+4. In the remaining space on top of the robot, place the *Arduino MEGA*
 ### Wiring
-All wiring was done following this chart
+All wiring was done following these charts
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Wiring%20Chart.png)
+![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
+*I don't remember if these were the colors. It's an easy fix though just tell me the right colors and I'll do it*
 
 # Test Equipment
 * Arduino Brain Code
