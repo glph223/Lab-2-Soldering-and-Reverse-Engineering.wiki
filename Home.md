@@ -3,7 +3,7 @@
 ## By: Greta Phillips, Alyssa Kelly, and Rachel Rohrer
 
 # Summary
-The goal of this lab was to learn how to properly set up and use a soldering iron, as well as to build and test a robot using Sparkfun pieces and Arduino.  
+The goal of this lab was to learn how to properly set up and use a soldering iron, as well as to build and test a robot using Sparkfun pieces and Arduino so that we can build them on our own in a future lab.
 
 # Materials
 * 2 Front Motor Mounts
@@ -30,8 +30,8 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 # Assembly Procedures
 
 ### Motors and Wheels
-1. For both motors, slide a *Rear Motor Mount* onto a motor and rotate the mount so that it snaps in place. Take care to make sure the wires are centered in the gap of the motor mount.
-2. For both motors, attach a *Front Motor Mount* by pressing it onto the protruding eyelet. The mounts' rounded edges should be on the same side.
+1. For both motors, slide a *Rear Motor Mount* onto the motor and rotate the mount so that it snaps in place. Take care to keep the wires centered in the gap of the motor mount.
+2. For both motors, attach a *Front Motor Mount* by pressing it onto the protruding eyelet of the motor. The rear and front motor mounts' rounded edges should be on the same side of the motor.
 3. Snap the motors onto the *Bottom Chassis Plate* using the horizontal slots near the sides. The rounded edges of the motor and the wires should be facing the center of the chassis piece.
 4. The motor shafts have two flat edges that match the flat edges of the wheels. Slide one wheel onto each motor shaft.
 5. The end result will look like this
