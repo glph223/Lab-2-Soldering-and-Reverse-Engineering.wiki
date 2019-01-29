@@ -35,12 +35,14 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 3. Snap the motors onto the *Bottom Chassis Plate* using the horizontal slots near the sides. The rounded edges of the motor and the wires should be facing the center of the chassis piece.
 4. The motor shafts have two flat edges that match the flat edges of the wheels. Slide one wheel onto each motor shaft.
 5. The end result will look like this
+
 ~w~h~a~t~e~v~e~r~
 ### Line Follower
 1. Place one of the two *Line Follower Boards* onto each end of the *Line Follower Mount* so that the pegs of the mount poke through the holes in the boards. The sensors should be facing down.
 2. Place the *Line Follower Mount Plate* on top of the mount so that the clip slides through the center slot of the plate.
 3. Snap the line follower assembly to the bottom side of the chassis at the front and route the wires through the large hole of the bottom plate.
 4. The end result will look like this
+
 ~w~h~a~t~e~v~e~r~
 ### Chassis
 1. Snap the *Nub Caster* into the middle slot at the back of the *Bottom Chassis Plate*. The caster should be on the bottom of the plate.
@@ -51,19 +53,23 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
       * Left Line Follower
       * Left Motor wires
       * Left Wheel Encoder
+         *_Did we have this?_
    * Through the Right Oval
       * Right Bumper Sensor
       * Right Line Follower
       * Right Motor wires
       * Right Wheel Encoder
+         *_I don't remember these but my memory is bad_
 4. Snap the *Top Chassis Plate* onto the *Side Struts*.
 5. The end result will look like this
+
 ~w~h~a~t~e~v~e~r~
 ### Batteries
 1. Make sure there are batteries in the *Battery Holder*.
 2. Place the *Battery Holder* into the back cavity between the top and bottom chassis plates. The barrel jack cable should come out on the left side.
 3. Position the *Battery Pack Clip* on top of the battery pack and snap it into the *Bottom Chassis Plate*
 5. The end result will look like this
+
 ~w~h~a~t~e~v~e~r~
 ### Breadboard and Arduino
 1. Attach the *Bread Board Power Supply Stick* onto the *Half-Breadboard*.
@@ -71,6 +77,7 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 3. Place the bread boards on top of the robot, sticky side of the breadboards down.
 4. In the remaining space on top of the robot, place the *Arduino MEGA*
 5. The end result will look like this
+
 ~w~h~a~t~e~v~e~r~
 ### Wiring
 All wiring was done following these charts
@@ -78,6 +85,9 @@ All wiring was done following these charts
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
 *I don't remember if these were the colors. It's an easy fix though just tell me the right colors and I'll do it*
 
+The robot will look like this at the end of the build
+
+~I~d~o~n~t~h~a~v~e~a~n~y~o~f~t~h~e~s~e~p~i~c~t~u~r~e~s~
 # Test Equipment
 * Arduino Brain Code
 * Computer 
