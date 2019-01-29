@@ -1,6 +1,6 @@
 # Lab 2: Soldering and Reverse Engineering
 
-# By: Greta Phillips, Alyssa Kelly, and Rachel Rohrer
+## By: Greta Phillips, Alyssa Kelly, and Rachel Rohrer
 
 # Summary
 The goal of this lab was to learn how to properly set up and use a soldering iron, as well as to build and test a robot using Sparkfun pieces and Arduino.  
@@ -33,12 +33,26 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 
 <img src="https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-20%20at%2012.54.43%20PM.png" width="500" >
 
+### Motors and Wheels
+1. laksjdhf
+2. lasdkfj
+### Line Follower
+
+### Chassis
+
+### Batteries
+
+### Breadboard and Arduino
+
+### Wiring
+
+
 # Test Equipment
 * Arduino Brain Code
 * Computer 
 
 # Test Procedures
-Ran the Arduino code.
+Upload Arduino code to the robot's Arduino and activate.
 
 # Test Results
 The Robot drove in a straight line.
