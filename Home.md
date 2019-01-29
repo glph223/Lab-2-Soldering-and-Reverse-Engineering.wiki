@@ -34,10 +34,14 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 2. For both motors, attach a *Front Motor Mount* by pressing it onto the protruding eyelet. The mounts' rounded edges should be on the same side.
 3. Snap the motors onto the *Bottom Chassis Plate* using the horizontal slots near the sides. The rounded edges of the motor and the wires should be facing the center of the chassis piece.
 4. The motor shafts have two flat edges that match the flat edges of the wheels. Slide one wheel onto each motor shaft.
+5. The end result will look like this
+~w~h~a~t~e~v~e~r~
 ### Line Follower
 1. Place one of the two *Line Follower Boards* onto each end of the *Line Follower Mount* so that the pegs of the mount poke through the holes in the boards. The sensors should be facing down.
 2. Place the *Line Follower Mount Plate* on top of the mount so that the clip slides through the center slot of the plate.
 3. Snap the line follower assembly to the bottom side of the chassis at the front and route the wires through the large hole of the bottom plate.
+4. The end result will look like this
+~w~h~a~t~e~v~e~r~
 ### Chassis
 1. Snap the *Nub Caster* into the middle slot at the back of the *Bottom Chassis Plate*. The caster should be on the bottom of the plate.
 2. On all four of the corners of the bottom plate, snap the *Side Struts* into place so that they are on the top side.
@@ -53,15 +57,21 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
       * Right Motor wires
       * Right Wheel Encoder
 4. Snap the *Top Chassis Plate* onto the *Side Struts*.
+5. The end result will look like this
+~w~h~a~t~e~v~e~r~
 ### Batteries
 1. Make sure there are batteries in the *Battery Holder*.
 2. Place the *Battery Holder* into the back cavity between the top and bottom chassis plates. The barrel jack cable should come out on the left side.
 3. Position the *Battery Pack Clip* on top of the battery pack and snap it into the *Bottom Chassis Plate*
+5. The end result will look like this
+~w~h~a~t~e~v~e~r~
 ### Breadboard and Arduino
 1. Attach the *Bread Board Power Supply Stick* onto the *Half-Breadboard*.
 2. Attach the *H-Bridge* onto the *Mini Breadboard*.
 3. Place the bread boards on top of the robot, sticky side of the breadboards down.
 4. In the remaining space on top of the robot, place the *Arduino MEGA*
+5. The end result will look like this
+~w~h~a~t~e~v~e~r~
 ### Wiring
 All wiring was done following these charts
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Wiring%20Chart.png)
@@ -73,10 +83,13 @@ All wiring was done following these charts
 * Computer 
 
 # Test Procedures
-Upload Arduino code to the robot's Arduino and activate.
+The previously written code was uploaded to the *Arduino MEGA* and the robot was turned on.
+In order to give adequate room for observation, the robot was allowed to run on the floor of the lab.
 
 # Test Results
 The Robot drove in a straight line.
 
 # Discussion
-As we did not have the equipment to build our own robot, we had to disassemble a robot. During disassembly, some of the nubs that the chassis pieces clipped onto broke off, so our robot had minor structural issues.
+As we didn't have the equipment to build our own robot, we had to disassemble a robot. During disassembly, some of the nubs that the chassis pieces clipped onto broke off, so our robot had minor structural issues. During initial test run, the *Bottom Chassis Plate* disconnected from one of the *Side Struts* and stopped the robot's motion. This was an easy fix.
+Also, the robot we rebuilt was built with different parts. As we went through the lab, we noticed extra pieces and needed to request pieces we didn't have.
+Despite the small setbacks such as these, our robot ran very well and I'm very proud of him uwu
