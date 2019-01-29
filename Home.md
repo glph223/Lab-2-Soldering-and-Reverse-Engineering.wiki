@@ -45,7 +45,7 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 ### Breadboard and Arduino
 
 ### Wiring
-
+![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Wiring%20Chart.png)
 
 # Test Equipment
 * Arduino Brain Code
