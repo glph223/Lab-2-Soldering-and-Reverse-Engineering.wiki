@@ -34,10 +34,15 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 <img src="https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-20%20at%2012.54.43%20PM.png" width="500" >
 
 ### Motors and Wheels
-1. laksjdhf
-2. lasdkfj
+1. For both motors, slide a Rear Motor Mount onto a motor and rotate the mount so that it snaps in place. Take care to make sure the wires are centered in the gap of the motor mount.
+2. For both motors, attach a Front Motor Mount by pressing it onto the protruding eyelet. The mounts' rounded edges should be on the same side.
+3. Snap the motors onto the Bottom Chassis Plate using the horizontal slots near the sides. The rounded edges of the motor and the wires should be facing the center of the chassis piece.
+4. The motor shafts have two flat edges that match the flat edges of the wheels. Slide one wheel onto each motor shaft.
 ### Line Follower
-
+1. Place one of the two Line Follower Boards onto each end of the Line Follower Mount so that the pegs of the mount poke through the holes in the boards. The sensors should be facing down.
+2. Place the Line Follower Mount Plate on top of the mount so that the clip slides through the center slot of the plate.
+3. 
+![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
 ### Chassis
 
 ### Batteries
@@ -45,6 +50,7 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 ### Breadboard and Arduino
 
 ### Wiring
+All wiring was done following this chart
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Wiring%20Chart.png)
 
 # Test Equipment
@@ -58,4 +64,4 @@ Upload Arduino code to the robot's Arduino and activate.
 The Robot drove in a straight line.
 
 # Discussion
-The results of this lab concluded that the testing equipment is working properly. As a group we were able to learn about the testing equipment and how to properly measure resistance, capacitance, power, amplitude, and frequency. 
+As we did not have the equipment to build our own robot, we had to disassemble a robot. During disassembly, some of the nubs that the chassis pieces clipped onto broke off, so our robot had minor structural issues.
