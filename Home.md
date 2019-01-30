@@ -69,8 +69,8 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 2. Place the *Battery Holder* into the back cavity between the top and bottom chassis plates. The barrel jack cable should come out on the left side.
 3. Position the *Battery Pack Clip* on top of the battery pack and snap it into the *Bottom Chassis Plate*
 5. The end result will look like this
+![](https://raw.githubusercontent.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/master/IMG_6823.jpg)
 
-~w~h~a~t~e~v~e~r~
 ### Breadboard and Arduino
 1. Attach the *Bread Board Power Supply Stick* onto the *Half-Breadboard*.
 2. Attach the *H-Bridge* onto the *Mini Breadboard*.
