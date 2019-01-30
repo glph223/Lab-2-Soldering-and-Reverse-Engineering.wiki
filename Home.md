@@ -52,14 +52,10 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
       * Left Bumper Sensor
       * Left Line Follower
       * Left Motor wires
-      * Left Wheel Encoder
-         *_Did we have this?_
    * Through the Right Oval
       * Right Bumper Sensor
       * Right Line Follower
       * Right Motor wires
-      * Right Wheel Encoder
-         *_I don't remember these but my memory is bad_
 4. Snap the *Top Chassis Plate* onto the *Side Struts*.
 5. The end result will look like this
 ![](https://raw.githubusercontent.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/master/IMG_6822.jpg)
