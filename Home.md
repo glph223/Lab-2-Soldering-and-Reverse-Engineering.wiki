@@ -62,8 +62,8 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
          *_I don't remember these but my memory is bad_
 4. Snap the *Top Chassis Plate* onto the *Side Struts*.
 5. The end result will look like this
+![](https://raw.githubusercontent.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/master/IMG_6822.jpg)
 
-~w~h~a~t~e~v~e~r~
 ### Batteries
 1. Make sure there are batteries in the *Battery Holder*.
 2. Place the *Battery Holder* into the back cavity between the top and bottom chassis plates. The barrel jack cable should come out on the left side.
