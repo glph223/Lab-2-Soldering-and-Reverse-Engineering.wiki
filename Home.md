@@ -84,7 +84,7 @@ All wiring was done following these charts
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Wiring%20Chart.png)
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
 
-The robot will run like this at the end of the build
+The robot will run like this at the end of the build. Click on the picture to watch the video.
 [![](http://img.youtube.com/vi/OkPPw6JJFjw/0.jpg)](http://www.youtube.com/watch?v=OkPPw6JJFjw "Robot Car")
 
 # Test Equipment
