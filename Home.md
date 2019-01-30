@@ -77,17 +77,15 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 3. Place the bread boards on top of the robot, sticky side of the breadboards down.
 4. In the remaining space on top of the robot, place the *Arduino MEGA*
 5. The end result will look like this
+![](https://raw.githubusercontent.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/master/IMG_6828.jpg)
 
-~w~h~a~t~e~v~e~r~
 ### Wiring
 All wiring was done following these charts
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Wiring%20Chart.png)
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
-*I don't remember if these were the colors. It's an easy fix though just tell me the right colors and I'll do it*
 
 The robot will look like this at the end of the build
 
-~I~d~o~n~t~h~a~v~e~a~n~y~o~f~t~h~e~s~e~p~i~c~t~u~r~e~s~
 # Test Equipment
 * Arduino Brain Code
 * Computer 
