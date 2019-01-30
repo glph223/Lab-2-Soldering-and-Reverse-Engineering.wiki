@@ -92,7 +92,7 @@ The previously written code was uploaded to the *Arduino MEGA* and the robot was
 In order to give adequate room for observation, the robot was allowed to run on the floor of the lab.
 
 # Test Results
-The Robot drove in a straight line.
+The Robot drove forward slowly and in a straight line.
 
 # Discussion
 As we didn't have the equipment to build our own robot, we had to disassemble a robot that was built in a previous year. During disassembly, some of the nubs that the chassis pieces clipped onto broke off, so our robot had minor structural issues. For example, during the initial test run, the *Bottom Chassis Plate* disconnected from one of the *Side Struts* and stopped the robot's motion. This was an easy fix, however.
