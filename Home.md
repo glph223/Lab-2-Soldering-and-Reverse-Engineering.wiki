@@ -85,7 +85,8 @@ All wiring was done following these charts
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
 
 The robot will run like this at the end of the build
-[![](https://www.youtube.com/watch?v=OkPPw6JJFjw)]
+[![](http://img.youtube.com/vi/OkPPw6JJFjw/0.jpg)](http://www.youtube.com/watch?v=OkPPw6JJFjw "Robot Car")
+
 # Test Equipment
 * Arduino Brain Code
 * Computer 
