@@ -84,7 +84,8 @@ All wiring was done following these charts
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Wiring%20Chart.png)
 ![](https://github.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/blob/master/BAE305%20Lab%202%20Jumper%20Wire%20for%20Line%20Follower.png)
 
-The robot will look like this at the end of the build
+The robot will run like this at the end of the build
+![](
 
 # Test Equipment
 * Arduino Brain Code
