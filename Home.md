@@ -35,7 +35,7 @@ The goal of this lab was to learn how to properly set up and use a soldering iro
 3. Snap the motors onto the *Bottom Chassis Plate* using the horizontal slots near the sides. The rounded edges of the motor and the wires should be facing the center of the chassis piece.
 4. The motor shafts have two flat edges that match the flat edges of the wheels. Slide one wheel onto each motor shaft.
 5. The end result will look like this
-
+![](https://raw.githubusercontent.com/glph223/Lab-2-Soldering-and-Reverse-Engineering/master/IMG_6820.jpg)
 ~w~h~a~t~e~v~e~r~
 ### Line Follower
 1. Place one of the two *Line Follower Boards* onto each end of the *Line Follower Mount* so that the pegs of the mount poke through the holes in the boards. The sensors should be facing down.
