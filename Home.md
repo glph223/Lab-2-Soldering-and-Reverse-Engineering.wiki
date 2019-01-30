@@ -3,7 +3,7 @@
 ## By: Greta Phillips, Alyssa Kelly, and Rachel Rohrer
 
 # Summary
-The goal of this lab was to learn how to properly set up and use a soldering iron, as well as to build and test a robot using Sparkfun pieces and Arduino so that we can build them on our own in a future lab.
+The goal of this lab was to learn how to properly set up and use a soldering iron, as well as to build and test a robot using Sparkfun pieces and Arduino so that we can build them on our own in a future lab. We took apart a preexisting robot to rebuild and it ran well.
 
 # Materials
 * 2 Front Motor Mounts
@@ -95,6 +95,6 @@ In order to give adequate room for observation, the robot was allowed to run on 
 The Robot drove in a straight line.
 
 # Discussion
-As we didn't have the equipment to build our own robot, we had to disassemble a robot. During disassembly, some of the nubs that the chassis pieces clipped onto broke off, so our robot had minor structural issues. During initial test run, the *Bottom Chassis Plate* disconnected from one of the *Side Struts* and stopped the robot's motion. This was an easy fix.
-Also, the robot we rebuilt was built with different parts. As we went through the lab, we noticed extra pieces and needed to request pieces we didn't have.
-Despite the small setbacks such as these, our robot ran very well and I'm very proud of him uwu
+As we didn't have the equipment to build our own robot, we had to disassemble a robot that was built in a previous year. During disassembly, some of the nubs that the chassis pieces clipped onto broke off, so our robot had minor structural issues. For example, during the initial test run, the *Bottom Chassis Plate* disconnected from one of the *Side Struts* and stopped the robot's motion. This was an easy fix, however.
+Also, the robot we disassembled was built with different parts from what we were using. We needed to request pieces we didn't have as we went through the lab.
+Despite these small setbacks, our robot was functional.
